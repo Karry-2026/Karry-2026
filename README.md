@@ -1,0 +1,30 @@
+# Karry · AI 内容运营 & AI 协作交付
+
+成都 · AI 内容运营 / 内容策划 / AI 协作工程验收 · 作品集站：[krui.top](https://krui.top)
+
+非编程科班出身，专注**把内容业务需求拆解为结构化 Prompt、Agent Skill 与可复跑的自动化验收链路**——核心不是“让 AI 生成东西”，而是用规则约束、多维评测与回归对账拦住 AI 的幻觉与静默错误。
+
+---
+
+## 精选公开项目
+
+| 项目 | 定位 | 可核验亮点 | 链接 |
+| :--- | :--- | :--- | :--- |
+| **[socratic-elenchus](https://github.com/Karry-2026/socratic-elenchus)** | AI Agent Skill · Prompt 工程与评测 | 五步苏格拉底反诘协议 + 4 条不可破规则 + 防诱导同意机制；**59 项 CI 结构校验** + **10 维 rubric 6 场景实测（107/110）** + 透明三轮自审与局限声明 | [仓库](https://github.com/Karry-2026/socratic-elenchus) · [实测报告](https://github.com/Karry-2026/socratic-elenchus/blob/main/test/RESULTS.md) |
+| **[pow-archer（爆裂弓箭手）](https://github.com/Karry-2026/pow-archer)** | 全程 AI 协作交付 · 3D 美漫割草游戏 | 零手写代码交付单文件 6,431 行（零图片、零音频文件、WebAudio 实时合成）；**51 次提交 / 21 个版本标签**；含 PRD、DEVLOG、三方数值对账脚本与 12+ 组回归断言拦截 AI 静默错误 | [在线试玩](https://karry-2026.github.io/pow-archer/) · [开发日志](https://github.com/Karry-2026/pow-archer/blob/main/docs/DEVLOG.md) |
+
+> 筹备中：`ai-content-ops-kit`（全脱敏 AI 内容生产工作流 + 3 平台改写 Skill + 多模型短视频脚本横向评测框架，完成后公开）。
+
+---
+
+## AI 协作原则（实操方法论）
+
+1. **先写约束再生成**：所有核心 Prompt 固定包含「目标、环境限制、验收标准、禁止动作」，高频规则固化为可复用的 Agent Skill。
+2. **不信自评，用脚本与外部基准对账**：内容侧执行官方来源双源事实核查；造物侧用跨文件对账脚本（`audit_numbers.py` / `calc_curve.py`）与回归用例拦住模型改坏逻辑却不报错的静默缺陷。
+3. **如实标注边界**：不伪装代码开发能力，重点交付**需求拆解 → 提示词约束 → 迭代验收 → 数据复盘**全闭环；每个公开项目同步记录未验证项与局限。
+
+---
+
+## 更多作品与联系
+
+- 完整案例与交互式作品集（含 AI 内容生产线拆解、游戏玩法 39 页拆解与版本回看）：**[krui.top](https://krui.top)**
