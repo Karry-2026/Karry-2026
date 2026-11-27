@@ -11,7 +11,7 @@
 | 项目 | 定位 | 可核验亮点 | 链接 |
 | :--- | :--- | :--- | :--- |
 | **[pow-archer-reborn（爆裂弓箭手 v2）](https://github.com/Karry-2026/pow-archer-reborn)** | 路线 A 架构重构 · 模块化 3D 割草游戏 | 审计 v1 5 处数值静默缺陷后推倒重做；**单主武器 + 18 项职业过滤弹幕词条 + 4 职业基石 + 主动冲刺**；「单一真相源」无头战斗引擎 + 3 段 DPS 极差审计（≤1.38×）+ **27,000 次发牌蒙特卡洛** + Playwright 桌面/移动端 E2E CI | [在线试玩](https://karry-2026.github.io/pow-archer-reborn/) · [PRD](https://github.com/Karry-2026/pow-archer-reborn/blob/main/docs/PRD.md) · [复盘日志](https://github.com/Karry-2026/pow-archer-reborn/blob/main/docs/DEVLOG.md) |
-| **[socratic-elenchus](https://github.com/Karry-2026/socratic-elenchus)** | AI Agent Skill · Prompt 工程与评测 | 五步苏格拉底反诘协议 + 4 条不可破规则 + 防诱导同意机制；**59 项 CI 结构校验** + **10 维 rubric 6 场景实测（107/110）** + 透明三轮自审与局限声明 | [仓库](https://github.com/Karry-2026/socratic-elenchus) · [实测报告](https://github.com/Karry-2026/socratic-elenchus/blob/main/test/RESULTS.md) |
+| **[decision-lenses（决策透镜）](https://github.com/Karry-2026/decision-lenses)** | Agent Skill · 多思想家方法论测试器 | 把 6 维度 12 家经典方法论拆成实用决策协议，每次核对硬约束后调度 3 家相互制衡并附原典、实操动作与盲点代价；**`data/lenses.json` 单源生成与自动化 CI 校验** + **桌面/移动端零溢出 Playwright 实测** + 一键提问生成器 | [在线工作台](https://karry-2026.github.io/decision-lenses/) · [仓库](https://github.com/Karry-2026/decision-lenses) · [PRD](https://github.com/Karry-2026/decision-lenses/blob/main/docs/PRD.md) |
 | **[pow-archer（爆裂弓箭手 v1）](https://github.com/Karry-2026/pow-archer)** | v1 单文件对比基线 · 3D 美漫割草游戏 | 零手写代码交付单文件 6,431 行（零图片、零音频文件、WebAudio 实时合成）；**51 次提交 / 21 个版本标签**；含 PRD、DEVLOG 与回归断言，现作为 v2 路线 A 重构的工程基线 | [在线试玩](https://karry-2026.github.io/pow-archer/) · [开发日志](https://github.com/Karry-2026/pow-archer/blob/main/docs/DEVLOG.md) |
 
 > 筹备中：`ai-content-ops-kit`（全脱敏 AI 内容生产工作流 + 3 平台改写 Skill + 多模型短视频脚本横向评测框架，完成后公开）。
