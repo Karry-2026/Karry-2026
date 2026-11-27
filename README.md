@@ -10,8 +10,9 @@
 
 | 项目 | 定位 | 可核验亮点 | 链接 |
 | :--- | :--- | :--- | :--- |
+| **[pow-archer-reborn（爆裂弓箭手 v2）](https://github.com/Karry-2026/pow-archer-reborn)** | 路线 A 架构重构 · 模块化 3D 割草游戏 | 审计 v1 5 处数值静默缺陷后推倒重做；**单主武器 + 18 项职业过滤弹幕词条 + 4 职业基石 + 主动冲刺**；「单一真相源」无头战斗引擎 + 3 段 DPS 极差审计（≤1.38×）+ **27,000 次发牌蒙特卡洛** + Playwright 桌面/移动端 E2E CI | [在线试玩](https://karry-2026.github.io/pow-archer-reborn/) · [PRD](https://github.com/Karry-2026/pow-archer-reborn/blob/main/docs/PRD.md) · [复盘日志](https://github.com/Karry-2026/pow-archer-reborn/blob/main/docs/DEVLOG.md) |
 | **[socratic-elenchus](https://github.com/Karry-2026/socratic-elenchus)** | AI Agent Skill · Prompt 工程与评测 | 五步苏格拉底反诘协议 + 4 条不可破规则 + 防诱导同意机制；**59 项 CI 结构校验** + **10 维 rubric 6 场景实测（107/110）** + 透明三轮自审与局限声明 | [仓库](https://github.com/Karry-2026/socratic-elenchus) · [实测报告](https://github.com/Karry-2026/socratic-elenchus/blob/main/test/RESULTS.md) |
-| **[pow-archer（爆裂弓箭手）](https://github.com/Karry-2026/pow-archer)** | 全程 AI 协作交付 · 3D 美漫割草游戏 | 零手写代码交付单文件 6,431 行（零图片、零音频文件、WebAudio 实时合成）；**51 次提交 / 21 个版本标签**；含 PRD、DEVLOG、三方数值对账脚本与 12+ 组回归断言拦截 AI 静默错误 | [在线试玩](https://karry-2026.github.io/pow-archer/) · [开发日志](https://github.com/Karry-2026/pow-archer/blob/main/docs/DEVLOG.md) |
+| **[pow-archer（爆裂弓箭手 v1）](https://github.com/Karry-2026/pow-archer)** | v1 单文件对比基线 · 3D 美漫割草游戏 | 零手写代码交付单文件 6,431 行（零图片、零音频文件、WebAudio 实时合成）；**51 次提交 / 21 个版本标签**；含 PRD、DEVLOG 与回归断言，现作为 v2 路线 A 重构的工程基线 | [在线试玩](https://karry-2026.github.io/pow-archer/) · [开发日志](https://github.com/Karry-2026/pow-archer/blob/main/docs/DEVLOG.md) |
 
 > 筹备中：`ai-content-ops-kit`（全脱敏 AI 内容生产工作流 + 3 平台改写 Skill + 多模型短视频脚本横向评测框架，完成后公开）。
 
